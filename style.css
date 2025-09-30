@@ -85,7 +85,7 @@ ul li::before{
     height: 23px;
     width: 23px;
     border-radius: 50%;
-    background-image: url('/images/circle_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png');
+    background-image: url('images/circle_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png');
     background-size: cover;
     background-position: center;
     top: 12px;
@@ -98,7 +98,7 @@ ul li.checked{
 }
 
 ul li.checked::before{
-    background-image: url('/images/radio_button_checked_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png');
+    background-image: url('images/radio_button_checked_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png');
 
 }
 
@@ -118,6 +118,7 @@ ul li span{
 ul li span:hover{
     background: #edeef0;
 }
+
 
 
 
