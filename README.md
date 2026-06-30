@@ -24,6 +24,9 @@ A simple and responsive **To-Do List** web application built using **HTML, CSS, 
 ## 📸 Screenshot
 
 > Add a screenshot of your application here.
+<img width="682" height="379" alt="Screenshot 2026-06-30 133705" src="https://github.com/user-attachments/assets/88ad4d41-551b-40b2-9f8a-4c74cec1d410" />
+<img width="689" height="462" alt="Screenshot 2026-06-30 133630" src="https://github.com/user-attachments/assets/f0f7765a-3ee7-4c0b-83ed-7915b2b8593e" />
+
 
 Example:
 
